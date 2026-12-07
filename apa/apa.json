@@ -6,6 +6,7 @@
       "name": "BR108",
       "description": "One channel of a 1980s British 24-channel console, measured channel by channel.",
       "url": "https://plugins.boxofrules.com/plugins/br108",
+      "icon": "icon.png",
       "images": [
         {
           "file": "images/main.png",
