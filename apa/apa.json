@@ -558,6 +558,13 @@
     "link_master_claimed": {
       "label": "Link master claimed",
       "description": "A desk instance became the master of its link group."
+    },
+    "link_opened": {
+      "label": "Link opened",
+      "description": "The user opened a link the plugin shows.",
+      "props": {
+        "link": {}
+      }
     }
   },
   "props": {
@@ -688,6 +695,24 @@
     "target": {
       "label": "Link",
       "type": "string",
+      "values": {
+        "listen-spotify": "Listen: Spotify",
+        "listen-apple": "Listen: Apple Music",
+        "listen-youtube": "Listen: YouTube",
+        "feedback": "Ideas",
+        "survey": "Listener survey",
+        "docs": "Manual",
+        "update-download": "Update download",
+        "privacy": "Privacy policy",
+        "apa-terms": "Audio Plugin Analytics terms",
+        "privacy-open-stats": "Privacy policy (sharing question)",
+        "apa-terms-card": "Apa terms card"
+      }
+    },
+    "link": {
+      "label": "Link",
+      "type": "string",
+      "description": "Which link was opened, by its own name. Builds from 7 Dec 2026 send link_opened; older ones sent link_click with target.",
       "values": {
         "listen-spotify": "Listen: Spotify",
         "listen-apple": "Listen: Apple Music",
