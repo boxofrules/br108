@@ -10,7 +10,252 @@
         {
           "file": "images/main.png",
           "alt": "The BR108 interface, main view.",
-          "caption": "Main view"
+          "caption": "Main view",
+          "hotspots": [
+            {
+              "control": "out_gain",
+              "shape": "rect",
+              "x": 0.0542,
+              "y": 0.1803,
+              "w": 0.0833,
+              "h": 0.6751,
+              "label": "Left fader"
+            },
+            {
+              "control": "eq_hpf",
+              "shape": "ellipse",
+              "x": 0.1583,
+              "y": 0.4085,
+              "w": 0.08,
+              "h": 0.0836,
+              "label": "Left HPF"
+            },
+            {
+              "control": "eq_lpf",
+              "shape": "ellipse",
+              "x": 0.2658,
+              "y": 0.4085,
+              "w": 0.08,
+              "h": 0.0836,
+              "label": "Left LPF"
+            },
+            {
+              "control": "colour",
+              "shape": "ellipse",
+              "x": 0.1708,
+              "y": 0.5479,
+              "w": 0.055,
+              "h": 0.0575,
+              "label": "Left colour"
+            },
+            {
+              "control": "drive",
+              "shape": "ellipse",
+              "x": 0.1708,
+              "y": 0.6664,
+              "w": 0.055,
+              "h": 0.0575,
+              "label": "Left drive"
+            },
+            {
+              "control": "warmth",
+              "shape": "ellipse",
+              "x": 0.1708,
+              "y": 0.7857,
+              "w": 0.055,
+              "h": 0.0575,
+              "label": "Left warmth"
+            },
+            {
+              "control": "channel",
+              "shape": "rect",
+              "x": 0.3717,
+              "y": 0.4164,
+              "w": 0.1008,
+              "h": 0.108,
+              "label": "Left voice"
+            },
+            {
+              "control": "eq_hi_g",
+              "shape": "ellipse",
+              "x": 0.265,
+              "y": 0.547,
+              "w": 0.08,
+              "h": 0.0836,
+              "label": "Left high gain"
+            },
+            {
+              "control": "eq_hi_f",
+              "shape": "rect",
+              "x": 0.3833,
+              "y": 0.5889,
+              "w": 0.075,
+              "h": 0.0296,
+              "label": "Left high frequency"
+            },
+            {
+              "control": "eq_mid_g",
+              "shape": "ellipse",
+              "x": 0.265,
+              "y": 0.6664,
+              "w": 0.08,
+              "h": 0.0836,
+              "label": "Left mid gain"
+            },
+            {
+              "control": "eq_mid_f",
+              "shape": "rect",
+              "x": 0.3833,
+              "y": 0.7082,
+              "w": 0.075,
+              "h": 0.0296,
+              "label": "Left mid frequency"
+            },
+            {
+              "control": "eq_lo_g",
+              "shape": "ellipse",
+              "x": 0.265,
+              "y": 0.7857,
+              "w": 0.08,
+              "h": 0.0836,
+              "label": "Left low gain"
+            },
+            {
+              "control": "eq_lo_f",
+              "shape": "rect",
+              "x": 0.3833,
+              "y": 0.8275,
+              "w": 0.075,
+              "h": 0.0296,
+              "label": "Left low frequency"
+            },
+            {
+              "control": "link_ch",
+              "shape": "rect",
+              "x": 0.475,
+              "y": 0.1568,
+              "w": 0.05,
+              "h": 0.0383,
+              "label": "Channel link"
+            },
+            {
+              "control": "channel2",
+              "shape": "rect",
+              "x": 0.5275,
+              "y": 0.4164,
+              "w": 0.1008,
+              "h": 0.108,
+              "label": "Right voice"
+            },
+            {
+              "control": "eq_lpf2",
+              "shape": "ellipse",
+              "x": 0.6525,
+              "y": 0.4085,
+              "w": 0.08,
+              "h": 0.0836,
+              "label": "Right LPF"
+            },
+            {
+              "control": "eq_hpf2",
+              "shape": "ellipse",
+              "x": 0.7608,
+              "y": 0.4085,
+              "w": 0.08,
+              "h": 0.0836,
+              "label": "Right HPF"
+            },
+            {
+              "control": "eq_hi_g2",
+              "shape": "ellipse",
+              "x": 0.6525,
+              "y": 0.547,
+              "w": 0.08,
+              "h": 0.0836,
+              "label": "Right high gain"
+            },
+            {
+              "control": "eq_hi_f2",
+              "shape": "rect",
+              "x": 0.5383,
+              "y": 0.5889,
+              "w": 0.075,
+              "h": 0.0296,
+              "label": "Right high frequency"
+            },
+            {
+              "control": "eq_mid_g2",
+              "shape": "ellipse",
+              "x": 0.6525,
+              "y": 0.6664,
+              "w": 0.08,
+              "h": 0.0836,
+              "label": "Right mid gain"
+            },
+            {
+              "control": "eq_mid_f2",
+              "shape": "rect",
+              "x": 0.5383,
+              "y": 0.7082,
+              "w": 0.075,
+              "h": 0.0296,
+              "label": "Right mid frequency"
+            },
+            {
+              "control": "eq_lo_g2",
+              "shape": "ellipse",
+              "x": 0.6525,
+              "y": 0.7857,
+              "w": 0.08,
+              "h": 0.0836,
+              "label": "Right low gain"
+            },
+            {
+              "control": "eq_lo_f2",
+              "shape": "rect",
+              "x": 0.5383,
+              "y": 0.8275,
+              "w": 0.075,
+              "h": 0.0296,
+              "label": "Right low frequency"
+            },
+            {
+              "control": "colour2",
+              "shape": "ellipse",
+              "x": 0.7725,
+              "y": 0.5479,
+              "w": 0.055,
+              "h": 0.0575,
+              "label": "Right colour"
+            },
+            {
+              "control": "drive2",
+              "shape": "ellipse",
+              "x": 0.7725,
+              "y": 0.6664,
+              "w": 0.055,
+              "h": 0.0575,
+              "label": "Right drive"
+            },
+            {
+              "control": "warmth2",
+              "shape": "ellipse",
+              "x": 0.7725,
+              "y": 0.7857,
+              "w": 0.055,
+              "h": 0.0575,
+              "label": "Right warmth"
+            },
+            {
+              "control": "out_gain2",
+              "shape": "rect",
+              "x": 0.8625,
+              "y": 0.1803,
+              "w": 0.0833,
+              "h": 0.6751,
+              "label": "Right fader"
+            }
+          ]
         },
         {
           "file": "images/question.png",
