@@ -1,0 +1,419 @@
+{
+  "$schema": "https://raw.githubusercontent.com/sournd/open-plugin-analytics/main/schema/apa.schema.json",
+  "spec": "0.1",
+  "products": {
+    "br108": {
+      "name": "BR108",
+      "description": "One channel of a 1980s British 24-channel console, measured channel by channel.",
+      "url": "https://plugins.boxofrules.com/plugins/br108",
+      "images": [
+        {
+          "file": "images/main.png",
+          "alt": "The BR108 interface, main view.",
+          "caption": "Main view"
+        },
+        {
+          "file": "images/question.png",
+          "alt": "The question BR108 asks before it shares any usage statistics.",
+          "caption": "Asks first"
+        }
+      ]
+    }
+  },
+  "events": {
+    "opened": {
+      "label": "Window opened",
+      "description": "The plugin window was opened."
+    },
+    "closed": {
+      "label": "Window closed",
+      "description": "The plugin window was closed, with how long it was open.",
+      "props": {
+        "seconds": {}
+      }
+    },
+    "panel_opened": {
+      "label": "Panel opened",
+      "description": "A panel inside the plugin was opened.",
+      "props": {
+        "panel": {}
+      }
+    },
+    "panel_closed": {
+      "label": "Panel closed",
+      "description": "A panel inside the plugin was closed, with how long it was open.",
+      "props": {
+        "panel": {},
+        "seconds": {}
+      }
+    },
+    "control_changed": {
+      "label": "Control moved",
+      "description": "The user moved a control by hand (a finished gesture), identified by parameter ID.",
+      "props": {
+        "control": {}
+      }
+    },
+    "preset_loaded": {
+      "label": "Preset loaded",
+      "description": "A preset was loaded.",
+      "props": {
+        "source": {
+          "values": {
+            "factory": "Factory",
+            "user": "Their own, a file or a link"
+          }
+        },
+        "preset": {}
+      }
+    },
+    "audio_context": {
+      "label": "Audio set-up",
+      "description": "The host's audio setup changed or was first seen.",
+      "props": {
+        "sample_rate": {},
+        "block_size": {},
+        "channels": {}
+      }
+    },
+    "config_snapshot": {
+      "label": "Settings snapshot",
+      "description": "How the plugin is set right now (settings, no audio).",
+      "props": {
+        "fmt": {},
+        "preset": {},
+        "stereo": {},
+        "link_ch": {},
+        "l_voice": {},
+        "l_colour": {},
+        "l_drive": {},
+        "l_warmth": {},
+        "l_in": {},
+        "l_out": {},
+        "l_mute": {},
+        "l_hpf": {},
+        "l_lpf": {},
+        "l_lo_f": {},
+        "l_lo_g": {},
+        "l_mid_f": {},
+        "l_mid_g": {},
+        "l_hi_f": {},
+        "l_hi_g": {},
+        "r_voice": {},
+        "r_colour": {},
+        "r_drive": {},
+        "r_warmth": {},
+        "r_in": {},
+        "r_out": {},
+        "r_mute": {},
+        "r_hpf": {},
+        "r_lpf": {},
+        "r_lo_f": {},
+        "r_lo_g": {},
+        "r_mid_f": {},
+        "r_mid_g": {},
+        "r_hi_f": {},
+        "r_hi_g": {}
+      }
+    },
+    "perf_sample": {
+      "label": "Load sample",
+      "description": "A reading of the plugin's own CPU load and dropout count.",
+      "props": {
+        "cpu_pct": {},
+        "xruns": {}
+      }
+    },
+    "voice_picker_opened": {
+      "label": "Voice picker opened",
+      "description": "The channel voice picker window was opened."
+    },
+    "picker_view_changed": {
+      "label": "Voice picker view changed",
+      "description": "The user switched the voice picker between the simple and detailed views.",
+      "props": {
+        "view": {
+          "values": {
+            "simple": "Simple",
+            "detailed": "Detailed"
+          }
+        }
+      }
+    },
+    "channel_select": {
+      "label": "Voice picked",
+      "description": "The user picked a channel voice in the picker.",
+      "props": {
+        "channel": {
+          "values": {
+            "0": "0",
+            "1": "1",
+            "2": "2",
+            "3": "3",
+            "4": "4",
+            "5": "5",
+            "6": "6",
+            "7": "7",
+            "8": "8",
+            "9": "9",
+            "10": "10",
+            "11": "11",
+            "12": "12",
+            "13": "13",
+            "14": "14",
+            "15": "15",
+            "16": "16",
+            "17": "17",
+            "18": "18",
+            "19": "19"
+          },
+          "unit": "index"
+        }
+      }
+    },
+    "ch_link_toggled": {
+      "label": "Left and right linked",
+      "description": "The user toggled linking of the left and right channel voices.",
+      "props": {
+        "on": {
+          "values": {
+            "0": "0",
+            "1": "1"
+          }
+        }
+      }
+    },
+    "channel_swap_cycle": {
+      "label": "Left and right swapped",
+      "description": "The user pressed the swap key that cycles left/right voice arrangements.",
+      "props": {
+        "state": {
+          "values": {
+            "0": "0",
+            "1": "1",
+            "2": "2",
+            "3": "3"
+          }
+        }
+      }
+    },
+    "preset_failed": {
+      "label": "Preset failed",
+      "description": "A preset failed to load or save.",
+      "props": {
+        "type": {
+          "values": {
+            "url": "Url",
+            "user": "User",
+            "save": "Save",
+            "file": "File"
+          }
+        },
+        "reason": {
+          "description": "Arrives as \"other\" on this project: the plugin does not pass this text on.",
+          "values": {
+            "other": "Not passed on"
+          }
+        }
+      }
+    },
+    "preset_menu": {
+      "label": "Preset menu",
+      "description": "The user used an item in the preset menu.",
+      "props": {
+        "action": {
+          "values": {
+            "save": "Save",
+            "save_cancelled": "Save cancelled",
+            "load_url": "Load url",
+            "load_url_cancelled": "Load url cancelled",
+            "load_file": "Load file"
+          }
+        }
+      }
+    },
+    "preset_saved": {
+      "label": "Preset saved",
+      "description": "The user saved a preset of their own (count only, no name)."
+    },
+    "link_click": {
+      "label": "Link opened",
+      "description": "The user clicked a link or button that opens a web page.",
+      "props": {
+        "target": {}
+      }
+    },
+    "support_nudge": {
+      "label": "Support card",
+      "description": "The support prompt was shown, or the user answered it.",
+      "props": {
+        "action": {
+          "values": {
+            "shown": "Shown",
+            "support": "Support",
+            "later": "Later",
+            "not ever": "Not ever"
+          }
+        }
+      }
+    },
+    "stats_copied": {
+      "label": "System info copied",
+      "description": "The user copied the system info block from the SYS panel."
+    },
+    "link_engaged": {
+      "label": "Instance linked",
+      "description": "A desk instance joined a link group with other instances."
+    },
+    "link_master_claimed": {
+      "label": "Link master claimed",
+      "description": "A desk instance became the master of its link group."
+    }
+  },
+  "props": {
+    "seconds": {
+      "label": "Seconds",
+      "type": "number",
+      "unit": "seconds",
+      "summary": "average"
+    },
+    "panel": {
+      "label": "Panel",
+      "type": "string",
+      "values": {
+        "sys": "Settings (SYS)",
+        "picker": "Voice picker",
+        "open-stats": "Sharing question"
+      }
+    },
+    "control": {
+      "label": "Control",
+      "type": "string",
+      "description": "The parameter IDs control_changed carries.",
+      "values": {
+        "channel": "Channel (voice)",
+        "channel2": "Channel R",
+        "colour": "Colour",
+        "colour2": "Colour R",
+        "desk_amt": "Desk",
+        "desk_amt2": "Desk R",
+        "drive": "Drive",
+        "drive2": "Drive R",
+        "in_gain": "Input",
+        "in_gain2": "Input R",
+        "out_gain": "Fader",
+        "out_gain2": "Fader R",
+        "mute": "Mute",
+        "mute2": "Mute R",
+        "eq_hpf": "HPF",
+        "eq_hpf2": "HPF R",
+        "eq_lpf": "LPF",
+        "eq_lpf2": "LPF R",
+        "eq_lo_f": "Low Freq",
+        "eq_lo_f2": "Low Freq R",
+        "eq_lo_g": "Low",
+        "eq_lo_g2": "Low R",
+        "eq_mid_f": "Mid Freq",
+        "eq_mid_f2": "Mid Freq R",
+        "eq_mid_g": "Mid",
+        "eq_mid_g2": "Mid R",
+        "eq_hi_f": "High Freq",
+        "eq_hi_f2": "High Freq R",
+        "eq_hi_g": "High",
+        "eq_hi_g2": "High R",
+        "warmth": "Warmth",
+        "warmth2": "Warmth R",
+        "link_ch": "Channel Link",
+        "link_on": "Link (desk only)",
+        "link_master": "Link Master (desk only)",
+        "link_drive": "Link Drive (desk only)",
+        "link_controls": "Link Controls (desk only)"
+      }
+    },
+    "source": {
+      "label": "Source",
+      "type": "string"
+    },
+    "preset": {
+      "label": "Preset",
+      "type": "string",
+      "description": "Factory presets by name. A preset the user made never travels."
+    },
+    "sample_rate": {
+      "label": "Sample rate",
+      "type": "number",
+      "unit": "hz",
+      "summary": "breakdown"
+    },
+    "block_size": {
+      "label": "Block size",
+      "type": "number",
+      "unit": "samples",
+      "summary": "breakdown"
+    },
+    "channels": {
+      "label": "Channels",
+      "type": "number",
+      "summary": "breakdown"
+    },
+    "cpu_pct": {
+      "label": "Processor load",
+      "type": "number",
+      "unit": "percent",
+      "summary": "average"
+    },
+    "xruns": {
+      "label": "Dropouts",
+      "type": "number",
+      "summary": "sum"
+    },
+    "view": {
+      "label": "View",
+      "type": "string"
+    },
+    "channel": {
+      "label": "Channel",
+      "type": "number"
+    },
+    "on": {
+      "label": "On",
+      "type": "number"
+    },
+    "state": {
+      "label": "State",
+      "type": "number"
+    },
+    "type": {
+      "label": "Type",
+      "type": "string"
+    },
+    "reason": {
+      "label": "Reason",
+      "type": "string"
+    },
+    "action": {
+      "label": "Action",
+      "type": "string"
+    },
+    "target": {
+      "label": "Link",
+      "type": "string",
+      "values": {
+        "listen-spotify": "Listen: Spotify",
+        "listen-apple": "Listen: Apple Music",
+        "listen-youtube": "Listen: YouTube",
+        "feedback": "Ideas",
+        "survey": "Listener survey",
+        "docs": "Manual",
+        "update-download": "Update download",
+        "privacy": "Privacy policy",
+        "apa-terms": "Audio Plugin Analytics terms",
+        "privacy-open-stats": "Privacy policy (sharing question)",
+        "apa-terms-card": "Apa terms card"
+      }
+    }
+  },
+  "parts": [
+    "controls.json"
+  ]
+}

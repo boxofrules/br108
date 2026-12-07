@@ -1,0 +1,313 @@
+{
+  "$schema": "https://raw.githubusercontent.com/sournd/open-plugin-analytics/main/schema/apa-part.schema.json",
+  "props": {
+    "fmt": {
+      "label": "Fmt",
+      "description": "Plugin format the host loaded (JUCE wrapper name); open set, trusted key, arrives as written.",
+      "type": "string"
+    },
+    "stereo": {
+      "label": "Stereo",
+      "description": "1 if this instance runs a stereo layout, else 0",
+      "type": "number",
+      "values": {
+        "0": "Mono",
+        "1": "Stereo"
+      },
+      "summary": "breakdown"
+    },
+    "link_ch": {
+      "label": "Link ch",
+      "description": "1 if the left and right channel voices are linked",
+      "type": "number",
+      "values": {
+        "0": "Unlinked",
+        "1": "Linked"
+      },
+      "summary": "breakdown"
+    },
+    "l_voice": {
+      "label": "L voice",
+      "description": "Console channel voice index, left (or mono) side. Range 0-19, see channels",
+      "type": "number",
+      "unit": "index",
+      "summary": "average"
+    },
+    "l_colour": {
+      "label": "L colour",
+      "description": "Colour amount, left (or mono) side. Range 0-400",
+      "type": "number",
+      "unit": "percent",
+      "summary": "average"
+    },
+    "l_drive": {
+      "label": "L drive",
+      "description": "Drive amount, left (or mono) side. Range 0-100",
+      "type": "number",
+      "unit": "percent",
+      "summary": "average"
+    },
+    "l_warmth": {
+      "label": "L warmth",
+      "description": "Warmth amount, left (or mono) side. Range 0-100",
+      "type": "number",
+      "unit": "percent",
+      "summary": "average"
+    },
+    "l_in": {
+      "label": "L in",
+      "description": "Input gain, left (or mono) side. Range -24 to 24",
+      "type": "number",
+      "unit": "dB",
+      "summary": "average"
+    },
+    "l_out": {
+      "label": "L out",
+      "description": "Fader gain, left (or mono) side. Range -60 to 12",
+      "type": "number",
+      "unit": "dB",
+      "summary": "average"
+    },
+    "l_mute": {
+      "label": "Mute on, left (or mono) side",
+      "type": "number",
+      "values": {
+        "0": "Off",
+        "1": "On"
+      },
+      "summary": "breakdown"
+    },
+    "l_hpf": {
+      "label": "L hpf",
+      "description": "High-pass filter step, left (or mono) side",
+      "type": "number",
+      "unit": "index",
+      "values": {
+        "0": "Off",
+        "1": "45 Hz",
+        "2": "70 Hz",
+        "3": "160 Hz",
+        "4": "360 Hz"
+      },
+      "summary": "breakdown"
+    },
+    "l_lpf": {
+      "label": "L lpf",
+      "description": "Low-pass filter step, left (or mono) side",
+      "type": "number",
+      "unit": "index",
+      "values": {
+        "0": "Off",
+        "1": "6 kHz",
+        "2": "8 kHz",
+        "3": "10 kHz",
+        "4": "14 kHz",
+        "5": "18 kHz"
+      },
+      "summary": "breakdown"
+    },
+    "l_lo_f": {
+      "label": "L lo f",
+      "description": "Low band frequency step, left (or mono) side",
+      "type": "number",
+      "unit": "index",
+      "values": {
+        "0": "35 Hz",
+        "1": "60 Hz",
+        "2": "110 Hz",
+        "3": "220 Hz"
+      },
+      "summary": "breakdown"
+    },
+    "l_lo_g": {
+      "label": "L lo g",
+      "description": "Low band gain, left (or mono) side. Range -16 to 16",
+      "type": "number",
+      "unit": "dB",
+      "summary": "average"
+    },
+    "l_mid_f": {
+      "label": "L mid f",
+      "description": "Mid band frequency step, left (or mono) side",
+      "type": "number",
+      "unit": "index",
+      "values": {
+        "0": "350 Hz",
+        "1": "700 Hz",
+        "2": "1.6 kHz",
+        "3": "3.2 kHz",
+        "4": "4.8 kHz",
+        "5": "7.2 kHz"
+      },
+      "summary": "breakdown"
+    },
+    "l_mid_g": {
+      "label": "L mid g",
+      "description": "Mid band gain, left (or mono) side. Range -18 to 18",
+      "type": "number",
+      "unit": "dB",
+      "summary": "average"
+    },
+    "l_hi_f": {
+      "label": "L hi f",
+      "description": "High band frequency step, left (or mono) side",
+      "type": "number",
+      "unit": "index",
+      "values": {
+        "0": "10 kHz",
+        "1": "12 kHz",
+        "2": "16 kHz"
+      },
+      "summary": "breakdown"
+    },
+    "l_hi_g": {
+      "label": "L hi g",
+      "description": "High band gain, left (or mono) side. Range -16 to 16",
+      "type": "number",
+      "unit": "dB",
+      "summary": "average"
+    },
+    "r_voice": {
+      "label": "R voice",
+      "description": "Console channel voice index, right side (only in stereo instances). Range 0-19, see channels",
+      "type": "number",
+      "unit": "index",
+      "summary": "average"
+    },
+    "r_colour": {
+      "label": "R colour",
+      "description": "Colour amount, right side (only in stereo instances). Range 0-400",
+      "type": "number",
+      "unit": "percent",
+      "summary": "average"
+    },
+    "r_drive": {
+      "label": "R drive",
+      "description": "Drive amount, right side (only in stereo instances). Range 0-100",
+      "type": "number",
+      "unit": "percent",
+      "summary": "average"
+    },
+    "r_warmth": {
+      "label": "R warmth",
+      "description": "Warmth amount, right side (only in stereo instances). Range 0-100",
+      "type": "number",
+      "unit": "percent",
+      "summary": "average"
+    },
+    "r_in": {
+      "label": "R in",
+      "description": "Input gain, right side (only in stereo instances). Range -24 to 24",
+      "type": "number",
+      "unit": "dB",
+      "summary": "average"
+    },
+    "r_out": {
+      "label": "R out",
+      "description": "Fader gain, right side (only in stereo instances). Range -60 to 12",
+      "type": "number",
+      "unit": "dB",
+      "summary": "average"
+    },
+    "r_mute": {
+      "label": "R mute",
+      "description": "Mute on, right side (only in stereo instances)",
+      "type": "number",
+      "values": {
+        "0": "Off",
+        "1": "On"
+      },
+      "summary": "breakdown"
+    },
+    "r_hpf": {
+      "label": "R hpf",
+      "description": "High-pass filter step, right side (only in stereo instances)",
+      "type": "number",
+      "unit": "index",
+      "values": {
+        "0": "Off",
+        "1": "45 Hz",
+        "2": "70 Hz",
+        "3": "160 Hz",
+        "4": "360 Hz"
+      },
+      "summary": "breakdown"
+    },
+    "r_lpf": {
+      "label": "R lpf",
+      "description": "Low-pass filter step, right side (only in stereo instances)",
+      "type": "number",
+      "unit": "index",
+      "values": {
+        "0": "Off",
+        "1": "6 kHz",
+        "2": "8 kHz",
+        "3": "10 kHz",
+        "4": "14 kHz",
+        "5": "18 kHz"
+      },
+      "summary": "breakdown"
+    },
+    "r_lo_f": {
+      "label": "R lo f",
+      "description": "Low band frequency step, right side (only in stereo instances)",
+      "type": "number",
+      "unit": "index",
+      "values": {
+        "0": "35 Hz",
+        "1": "60 Hz",
+        "2": "110 Hz",
+        "3": "220 Hz"
+      },
+      "summary": "breakdown"
+    },
+    "r_lo_g": {
+      "label": "R lo g",
+      "description": "Low band gain, right side (only in stereo instances). Range -16 to 16",
+      "type": "number",
+      "unit": "dB",
+      "summary": "average"
+    },
+    "r_mid_f": {
+      "label": "R mid f",
+      "description": "Mid band frequency step, right side (only in stereo instances)",
+      "type": "number",
+      "unit": "index",
+      "values": {
+        "0": "350 Hz",
+        "1": "700 Hz",
+        "2": "1.6 kHz",
+        "3": "3.2 kHz",
+        "4": "4.8 kHz",
+        "5": "7.2 kHz"
+      },
+      "summary": "breakdown"
+    },
+    "r_mid_g": {
+      "label": "R mid g",
+      "description": "Mid band gain, right side (only in stereo instances). Range -18 to 18",
+      "type": "number",
+      "unit": "dB",
+      "summary": "average"
+    },
+    "r_hi_f": {
+      "label": "R hi f",
+      "description": "High band frequency step, right side (only in stereo instances)",
+      "type": "number",
+      "unit": "index",
+      "values": {
+        "0": "10 kHz",
+        "1": "12 kHz",
+        "2": "16 kHz"
+      },
+      "summary": "breakdown"
+    },
+    "r_hi_g": {
+      "label": "R hi g",
+      "description": "High band gain, right side (only in stereo instances). Range -16 to 16",
+      "type": "number",
+      "unit": "dB",
+      "summary": "average"
+    }
+  }
+}
