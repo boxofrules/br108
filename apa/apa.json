@@ -254,6 +254,51 @@
               "w": 0.0833,
               "h": 0.6751,
               "label": "Right fader"
+            },
+            {
+              "event": "preset_loaded",
+              "shape": "rect",
+              "x": 0.7875,
+              "y": 0.0287,
+              "w": 0.0942,
+              "h": 0.0261,
+              "label": "Preset"
+            },
+            {
+              "panel": "sys",
+              "shape": "ellipse",
+              "x": 0.9475,
+              "y": 0.0244,
+              "w": 0.0317,
+              "h": 0.0331,
+              "label": "Settings"
+            },
+            {
+              "event": "channel_swap_cycle",
+              "shape": "rect",
+              "x": 0.48,
+              "y": 0.115,
+              "w": 0.04,
+              "h": 0.0279,
+              "label": "Swap left and right"
+            },
+            {
+              "link": "feedback",
+              "shape": "ellipse",
+              "x": 0.02,
+              "y": 0.9547,
+              "w": 0.0283,
+              "h": 0.0296,
+              "label": "Ideas"
+            },
+            {
+              "link": "survey",
+              "shape": "ellipse",
+              "x": 0.0667,
+              "y": 0.9547,
+              "w": 0.0283,
+              "h": 0.0296,
+              "label": "Listener survey"
             }
           ]
         },
